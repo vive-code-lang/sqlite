@@ -1,0 +1,14 @@
+.research-cache/
+__pycache__/
+.venv/
+.vive-build/
+*.vpkg
+*.log
+.env
+.env.*
+!.env.example
+.DS_Store
+/LOCAL_AGENTS.md
+/CLAUDE.local.md
+/.mcp.json
+/.local/
