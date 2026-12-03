@@ -3,12 +3,16 @@
 The [project guide](README.md) describes the checked connection and statement
 operations and the libsqlite3 provider.
 
-This repository owns the application code and its tests. The compiler and
-standard library come from the [Vive language
-repository](https://github.com/vive-code-lang/vive), pinned at `deps/vive`. For
-a compiler change, reduce the failure to a small example in Vive, land the fix
-in the language repository and advance the pin here with a test of the affected
-caller.
+This repository owns the application code and its tests. Report problems with
+the statement library, clients or provider in the
+[SQLite integration issue tracker](https://github.com/vive-code-lang/sqlite/issues).
+
+The compiler and standard library come from the
+[Vive language repository](https://github.com/vive-code-lang/vive), pinned at
+`deps/vive`. For a compiler failure, share a small example in the
+[Vive issue tracker](https://github.com/vive-code-lang/vive/issues). Land the
+fix in the language repository, then advance the pin here and test the
+affected caller.
 
 ## Verify the public operation
 
