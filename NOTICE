@@ -1,0 +1,11 @@
+SQLite connection library in Vive
+Copyright 2026 Vive contributors
+https://github.com/vive-code-lang/vive
+
+Original Vive work is licensed under the Apache License, Version 2.0,
+with the LLVM exception. See LICENSE for the complete terms.
+Contributors retain copyright in their respective contributions.
+
+The C provider links to the system SQLite library. SQLite's authors
+dedicate the library and its documentation to the public domain.
+https://www.sqlite.org/copyright.html
