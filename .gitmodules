@@ -1,0 +1,4 @@
+[submodule "deps/vive"]
+	path = deps/vive
+	url = https://github.com/vive-code-lang/vive.git
+	shallow = true
